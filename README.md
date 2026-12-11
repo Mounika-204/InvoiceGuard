@@ -157,13 +157,13 @@ All invoices used in the verification log are synthetic demonstration documents.
 
 ## Demo
 
-Demo video: To be added.
+Demo video: https://youtu.be/ynqcxIaWWL8
 
 ## Submission details
 
 - Challenge: The Invoice That Almost Got Paid
 - Project: InvoiceGuard
 - Developer: Mounika Tulasi
-- GitHub repository: To be added.
-- Demo video: To be added.
+- GitHub repository: https://github.com/Mounika-204/InvoiceGuard
+- Demo video: https://youtu.be/ynqcxIaWWL8
 - Verification: Eight scenarios across five distinct synthetic invoice records.
