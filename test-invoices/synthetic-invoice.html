@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Synthetic Invoice Test</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 45px;
+  color: #222;
+}
+.header {
+  text-align: center;
+  border-bottom: 2px solid #222;
+  padding-bottom: 15px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 25px;
+}
+th, td {
+  border: 1px solid #777;
+  padding: 10px;
+  text-align: left;
+}
+.notice {
+  margin-top: 35px;
+  padding: 12px;
+  border: 2px solid #b00;
+  color: #b00;
+  font-weight: bold;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+<div class="header">
+  <h1>DEMO OFFICE SUPPLIES</h1>
+  <p>12 Market Street, Vijayawada, Andhra Pradesh 520001</p>
+  <p>GSTIN: 37ABCDE1234F1Z5</p>
+  <h2>TAX INVOICE</h2>
+</div>
+
+<p><b>Invoice Number:</b> DS-2026-1042</p>
+<p><b>Invoice Date:</b> 10-12-2026</p>
+<p><b>Due Date:</b> 20-12-2026</p>
+<p><b>Bill To:</b> City Council Test Department</p>
+
+<table>
+<thead>
+<tr>
+<th>Description</th>
+<th>Quantity</th>
+<th>Unit Price</th>
+<th>Amount</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>Office Paper</td><td>10</td><td>200.00</td><td>2000.00</td></tr>
+<tr><td>Printer Ink</td><td>5</td><td>800.00</td><td>4000.00</td></tr>
+<tr><td>Office Files</td><td>20</td><td>290.00</td><td>5800.00</td></tr>
+</tbody>
+</table>
+
+<h3>Subtotal: 11800.00</h3>
+<h3>CGST (9%): 1062.00</h3>
+<h3>SGST (9%): 1062.00</h3>
+<h2>Grand Total: 13924.00</h2>
+
+<div class="notice">
+SYNTHETIC TEST INVOICE — NOT VALID FOR PAYMENT OR TAX CLAIM
+</div>
+</body>
+</html>
